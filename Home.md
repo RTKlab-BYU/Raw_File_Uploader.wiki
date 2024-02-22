@@ -19,7 +19,7 @@ If MS Connect is running on your device, you can ignore this step.
 ```
 http://127.0.0.1/files/api/
 ```
-<span style="color:blue">some *blue* text</span>.
+<span style="color:blue">some blue text</span>.
 ```
 http://localhoast/files/api/
 ```
