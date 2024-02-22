@@ -15,13 +15,13 @@ If you are stuck or struggling the steps are laid out with pictures [Here](https
 # How to use
 The first step is to connect the server and your account to the uploader. To do this click on the server tab, You need to replace the server address with your target address.
 
-If MS Connect is running on your device, you can ignore this step.
+If MS Connect is running on your device use:
 ```
-http://127.0.0.1/files/api/
+http://127.0.0.1/files/api/ or http://localhoast/files/api/
 ```
-<span style="color:blue">some blue text</span>.
+If it is not 
 ```
-http://localhoast/files/api/
+http://IP_Adress_Here/files/api/
 ```
 
 ## Single file/folder
