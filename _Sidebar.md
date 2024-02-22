@@ -1,7 +1,7 @@
 * [Overview](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki)
 * [Downloading Raw_File_Uploader](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki#download)
 * [Quick Start](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/Quick-Start)
-* Uploading a Single File/Folder
+* [Uploading a Single File/Folder](
 * Uploading Multiple Files
 * Uploading all Files/Folders inside a Folder
 * How Auto-Uploading Works
