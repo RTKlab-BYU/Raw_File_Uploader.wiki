@@ -32,3 +32,5 @@ Now you should be able to upload files to MS Connect.
 ## Multiple files
 ## Whole folder 
 
+# Other Help
+- [Youtube tutorial: How to upload MS files to MS Connect](https://www.youtube.com/watch?v=QtjuPzsPuKY)
