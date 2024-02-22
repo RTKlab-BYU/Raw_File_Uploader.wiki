@@ -29,7 +29,9 @@ Next, insert your Username and Password and click "Verify Account".
 Now you should be able to upload files to MS Connect.
 
 ## Single file/folder
+
 ## Multiple files
+
 ## Whole folder 
 
 # Other Help
