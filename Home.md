@@ -13,4 +13,18 @@ With the .zip folder, follow these steps
 If you are stuck or struggling the steps are laid out with pictures [Here](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/Downloading-Raw_File_uploader-Pictures)
 
 # How to use
+The first step is to connect the server and your account to the uploader. To do this click on the server tab, You need to replace the server address with your target address.
+
+If MS Connect is running on your device, you can ignore this step.
+```
+http://127.0.0.1/files/api/
+```
+<span style="color:blue">some *blue* text</span>.
+```
+http://localhoast/files/api/
+```
+
+## Single file/folder
+## Multiple files
+## Whole folder 
 
