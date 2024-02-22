@@ -1,8 +1,4 @@
-Under Construction
-
 [This page is based on a Youtube video](https://www.youtube.com/watch?v=QtjuPzsPuKY)
-
-**Before you begin this tutorial please make sure you have MS Connect completely working**
 
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/0d82ac03-33d3-4074-85b5-5d935eaced73)
 
