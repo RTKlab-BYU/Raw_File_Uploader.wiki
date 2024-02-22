@@ -29,10 +29,16 @@ Next, insert your Username and Password and click "Verify Account".
 Now you should be able to upload files to MS Connect.
 
 ## Single file/folder
+First, browse or type a filename (or files separated by '.'), then click 'manual upload files/folder'
+![image](https://user-images.githubusercontent.com/26573132/201094212-13ffc6b9-5af3-4c19-98ba-586b950cd67c.png)
 
 ## Multiple files
+First, browse or type a folder location (or add folders separated by '.'), then click 'manual upload files/folder'
+![image](https://user-images.githubusercontent.com/26573132/201094511-4285c49b-877b-49c0-be1a-6a74b157f177.png)
 
-## Whole folder 
+## Whole folder (or subfolders if MS data is stored in folders)
+First, browse or type a folder location (or files separated by '.'), then click 'manual upload files/folder'.
+![image](https://user-images.githubusercontent.com/26573132/201094698-36bc802b-68e2-4b56-a4e5-e1a19822c9b5.png)
 
 # Other Help
 - [Youtube tutorial: How to upload MS files to MS Connect](https://www.youtube.com/watch?v=QtjuPzsPuKY)
