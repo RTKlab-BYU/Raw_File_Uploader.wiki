@@ -6,3 +6,9 @@ Raw file uploader is a upload tool to be used with [Proteomics Data Manager](htt
 ![page_4_filled](https://user-images.githubusercontent.com/77813931/200660490-8f947ef6-ed0b-4cbd-a175-395c98072645.PNG)
 ![Email_notification](https://user-images.githubusercontent.com/77813931/200660492-9b0fa0dd-dd07-4461-85f1-ea1729ee3e07.PNG)
 ![file_lock](https://user-images.githubusercontent.com/77813931/200660493-624dbcb5-7ffc-4748-9ad6-1d274a9540c4.PNG)
+
+# Download
+You can download the uploader from the [GitHub](https://github.com/RTKlab-BYU/Raw_File_Uploader/releases) page or click [Download](https://github.com/RTKlab-BYU/Raw_File_Uploader/releases/download/1.7.1/Raw_File_Uploader_1.7.5.zip) for it to download directly
+
+# How to use
+
