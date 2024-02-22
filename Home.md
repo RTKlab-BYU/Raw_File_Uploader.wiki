@@ -13,7 +13,7 @@ With the .zip folder, follow these steps
 If you are stuck or struggling the steps are laid out with pictures [Here](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/Downloading-Raw_File_uploader-Pictures)
 
 # How to use
-Before you can upload files to MS Connect you need to set up a pathway for the Raw file uploader to reach MS Connect. For this, you'll need the server IP address for MS Connect.
+Before you can upload files to MS Connect you need to set up a pathway for the Raw file uploader to reach MS Connect. For this, you'll need the server IP address for MS Connect and your Username and Password.
 ![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/55a75417-a4c7-489f-8943-1576093f7678)
 
 
@@ -25,7 +25,8 @@ If MS Connect is running on a different device replace "IP_Address_Here" with th
 ```
 http://IP_Address_Here/files/api/
 ```
-
+Next, insert your Username and Password and click "Verify Account". 
+Now you should be able to upload files to MS Connect.
 
 ## Single file/folder
 ## Multiple files
