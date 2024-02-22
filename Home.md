@@ -19,9 +19,9 @@ If MS Connect is running on your device use:
 ```
 http://127.0.0.1/files/api/ or http://localhoast/files/api/
 ```
-If it is not 
+If MS Connect is running on a different device you'll need to retrieve the IP address and insert it.
 ```
-http://IP_Adress_Here/files/api/
+http://**IP_Adress_Here**/files/api/
 ```
 
 ## Single file/folder
