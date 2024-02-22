@@ -10,5 +10,7 @@ With the .zip folder, follow these steps
 - if you are restricted by security, click more info then "Run Anyways"
 - Once complete the Raw File Uploader is installed
 
+If you are stuck or struggling the steps are laid out with pictures [Here](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/Downloading-Raw_File_uploader-Pictures)
+
 # How to use
 
