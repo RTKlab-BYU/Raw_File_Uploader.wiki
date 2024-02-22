@@ -1,5 +1,3 @@
-[This page is based on a Youtube video](https://www.youtube.com/watch?v=QtjuPzsPuKY)
-
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/0d82ac03-33d3-4074-85b5-5d935eaced73)
 
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/fa041d9a-0b4c-4ede-b2cf-b62927014102)
