@@ -1,6 +1,4 @@
-This if for advanced Users
-
-In this uploader there are 4 preset data types
+In this uploader, there are 4 preset data types if your file doesnt match any of these data types you will need to create your own preset.
 - Thermo_Raw (.raw)
 
 ![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/93414faa-b341-4db3-9899-374b8c1bab7c)
