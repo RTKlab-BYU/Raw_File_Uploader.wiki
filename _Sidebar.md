@@ -5,6 +5,6 @@
 * [Uploading Multiple Files](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki#multiple-files)
 * [Uploading all Files/Folders inside a Folder](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki#whole-folder)
 * How Auto-Uploading Works
-* How to set up custom data types
+* [How to set up custom data types](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/How-to-set-up-custom-data-types)
 * Other Settings
 * FAQ
