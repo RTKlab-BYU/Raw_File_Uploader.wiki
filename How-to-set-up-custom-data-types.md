@@ -19,9 +19,14 @@ In this uploader there are 4 preset data types
 
 You are not limited to there 4 types of upload files. You may also select the "Others" File Type Configuration to set your settings.
 
-*** File Type Configuration 
-*** File extension
-*** Acq program name
-*** folder_base_data
-*** Upload Delays(sec)
-*** Final file
+** File Type Configuration 
+
+** File extension
+
+** Acq program name
+
+** folder_base_data
+
+** Upload Delays(sec)
+
+** Final file
