@@ -54,5 +54,6 @@ Examples
 
 **Saving your Preset**
 Once you set up your configuration you should save the settings for easy access for next time. 
-![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/4f179f38-24dd-426e-8b59-eec1510f87e4)
+![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/67551d9d-a04e-4b38-89c1-777b253eda4c)
+
 
