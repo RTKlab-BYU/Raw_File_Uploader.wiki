@@ -20,6 +20,16 @@ In this uploader there are 4 preset data types
 You are not limited to there 4 types of upload files. You may also select the "Others" File Type Configuration to set your settings.
 
 **File Type Configuration**
+To find this you will need to find the file and view its properties
+
+![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/749d0027-43df-4be9-8b71-2a608c43c901)
+
+![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/9d460a73-1c1f-46e8-ba37-cd43f1a53dd6)
+
+Once you have the file type write in:
+```
+*.File_Type
+```
 
 **File extension**
 
