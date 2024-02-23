@@ -33,7 +33,29 @@ Before you upload it is good practice to record important information for your c
 
 ![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/1024e28f-01e4-4fd2-a29c-5f0c660f98a2)
 
+**Project name**
+This is where you write the name of the project that you are working on
 
+**Batch Name**
+This is a subclass of the project, naming a Batch helps identify What is being tested. It is good practice to write the date or some other type of identifier to help you distinguish batches.
+
+**Enable batch name**
+Checking this box will create a separate folder to store this batch in
+
+**Assign to other user**
+After selecting "Pull user List" this will allow you to assign the file uploaded to a specific user
+
+**Description**
+Use this to write important information about your batch such as, the description of the project, the specifics of the batch, and the date on which these things were performed. *The more information you record the easier it is for others to understand your data*
+
+**Temporary Data**
+Enabling this will preset your data to delete after 3 months
+
+**File Type Configuration**
+This is a setting that tells the uploader what type of data you are uploading.
+
+**Upload Delay(Sec)**
+This setting provides buffer time between uploads.
 
 ## Single file/folder
 First, browse or type a filename (or files separated by '.'), then click 'manual upload files/folder'
