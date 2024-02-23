@@ -54,6 +54,9 @@ Examples
 
 **Saving your Preset**
 Once you set up your configuration you should save the settings for easy access for next time. 
+
 ![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/67551d9d-a04e-4b38-89c1-777b253eda4c)
 
-
+- Go to the top left of the program and click "File", then "Save settings as"
+- Name your file and store it in an easy place to access
+- Next time you need to upload a file of that data type open up your save file. click "File" then "Load settings from" and select your save file.
