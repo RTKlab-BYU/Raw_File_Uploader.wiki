@@ -30,6 +30,13 @@ Once you have the file type write in:
 ```
 *.File_Type
 ```
+Examples
+```
+*.raw
+```
+```
+*.d
+```
 
 **File extension**
 
