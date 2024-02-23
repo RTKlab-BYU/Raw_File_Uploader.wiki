@@ -28,6 +28,9 @@ http://IP_Address_Here/files/api/
 Next, insert your Username and Password and click "Verify Account". 
 Now you should be able to upload files to MS Connect.
 
+## Configure Settings
+
+
 ## Single file/folder
 First, browse or type a filename (or files separated by '.'), then click 'manual upload files/folder'
 ![image](https://user-images.githubusercontent.com/26573132/201094212-13ffc6b9-5af3-4c19-98ba-586b950cd67c.png)
