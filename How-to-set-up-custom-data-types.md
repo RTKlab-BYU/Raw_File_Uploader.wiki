@@ -51,3 +51,8 @@ Examples
 **Upload Delays(sec)**
 
 **Final file**
+
+**Saving your Preset**
+Once you set up your configuration you should save the settings for easy access for next time. 
+![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/4f179f38-24dd-426e-8b59-eec1510f87e4)
+
