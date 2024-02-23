@@ -29,6 +29,10 @@ Next, insert your Username and Password and click "Verify Account".
 Now you should be able to upload files to MS Connect.
 
 ## Configure Settings
+Before you upload it is good practice to record important information for your colleagues and your future self. These settings also tell the Uploader and MS Connect how to process this information.
+
+![image](https://github.com/RTKlab-BYU/Raw_File_Uploader/assets/94769317/1024e28f-01e4-4fd2-a29c-5f0c660f98a2)
+
 
 
 ## Single file/folder
