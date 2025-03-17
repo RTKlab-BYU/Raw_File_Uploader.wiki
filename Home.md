@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the Raw File Uploader wiki!
 
-User manual can also be downloaded as a PDF from the following link.
+User manual can be downloaded as a PDF from the following link.
 [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
 
 ## Support & Setup Assistance
