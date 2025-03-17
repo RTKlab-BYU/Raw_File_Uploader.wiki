@@ -6,5 +6,4 @@
 * [Uploading all Files/Folders inside a Folder](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki#whole-folder-or-subfolders-if-ms-data-is-stored-in-folders)
 * [Email Alert System](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/Email-Alert-System)
 * [How to set up custom data types](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/How-to-set-up-custom-data-types)
-* Other Settings
-* FAQ
+
