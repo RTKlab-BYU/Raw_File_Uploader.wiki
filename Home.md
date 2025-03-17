@@ -1,3 +1,14 @@
+# Introduction
+Welcome to the Raw File Uploader wiki!
+
+User manual can also be downloaded as a PDF from the following link.
+[MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
+
+## Support & Setup Assistance
+If you require any help with installation, configuration, or general usage, our dedicated support team is here to assist you.  
+Please contact us at [msconnectservice@gmail.com](mailto:msconnectservice@gmail.com).
+
+
 # Raw file uploader
 Raw file uploader is an upload tool to be used with [Proteomics Data Manager](https://github.com/xiaofengxie128/Proteomic-Data-Manager) for uploading raw files to the database with metadata about the analysis. The program is built on C# with .net 4.5.1 (same framework as Thermo Orbitrap Tribride) for the Windows platform.
 ![page_1_filled](https://user-images.githubusercontent.com/77813931/200660484-fcdb4bf7-0971-40b3-94f3-20a6513c8b5e.PNG)
